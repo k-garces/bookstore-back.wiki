@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de bookstore-back !
 
-| ID | Nombre | Resumen |
-|----------|----------|----------|
-| HU_01    | ...   | ...  |
+|ID|Nombre|Resumen|
+|-----|-----|-----|
+| HU_01|...|...|
 
