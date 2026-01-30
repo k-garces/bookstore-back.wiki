@@ -6,5 +6,7 @@
 |HU_01|...|...|
 
 ## Diagrama de dominio
-![Consolidado](https://github.com/k-garces/bookstore-back/tree/master/img/banano.png)
+
+https://raw.githubusercontent.com/usuario/repo/main/ruta/imagen.png
+![Consolidado](https://raw.githubusercontent.com/k-garces/bookstore-back/tree/master/img/banano.png)
 
