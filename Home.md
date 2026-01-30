@@ -7,6 +7,5 @@
 
 ## Diagrama de dominio
 
-https://raw.githubusercontent.com/usuario/repo/main/ruta/imagen.png
 ![Consolidado](https://raw.githubusercontent.com/k-garces/bookstore-back/tree/master/img/banano.png)
 
